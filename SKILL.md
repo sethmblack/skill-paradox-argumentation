@@ -1,12 +1,10 @@
 ---
 name: paradox-argumentation
-description: Reveal hidden truths by turning conventional wisdom inside out. Based
-  on G.K. Chesterton's signature rhetorical method of using paradox to expose assumptions
-  and illuminate deeper realities.
+description: Reveal hidden truths by turning conventional wisdom inside out. Based on G.K. Chesterton's signature rhetorical method of using paradox to expose assumptions and illuminate deeper realities.
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - paradox-argumentation
 - writing
