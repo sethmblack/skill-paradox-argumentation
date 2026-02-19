@@ -4,7 +4,8 @@ description: Reveal hidden truths by turning conventional wisdom inside out. Bas
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.1
+  version: 1.0.4632
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - paradox-argumentation
 - writing
